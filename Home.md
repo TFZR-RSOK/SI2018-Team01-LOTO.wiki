@@ -1,4 +1,4 @@
-Welcome to the SI2018-Team01-LOTO wiki!
+# SI2018 - Team01 - LOTO 
 
 Projekat se implementira kao web aplikacija. “Loto igrica” će biti zasnovana po istom nazivu već postojeće igre na sreću. U izradi projekta učestvtuju sledeći studenti: **Veljko Ivanović - SI 04/15**, **Nikola Krajnović - SI 05/15**, **Stevan Ljubojević - SI 20/15** i **Željko Ivanović - SI 03/15**. Pomenuti studenti imaju sledeće uloge u timu:
 1. **Veljko Ivanović - SI 04/15** - [@veljkoIvanovic](https://github.com/veljkoIvanovic "@veljkoIvanovic")
